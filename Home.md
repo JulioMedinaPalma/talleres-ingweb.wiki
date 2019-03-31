@@ -1,0 +1,1 @@
+En el taller 0 del curso de ingeniería web definimos diversos términos orientados a git, también se aprendió a crear, clonar y actualizar repositorios desde las lineas de comando de git bash, así como también a crear ramas, como pasar de una a la otra y como guardar la información en ellas. 
